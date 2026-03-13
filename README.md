@@ -5,7 +5,7 @@
 </div>  
 
 <div align="center">  
-<a href="https://dawnanao5708.github.io/.github/planet-vpn">  
+<a href="https://klarasadbury.github.io/.github/planet-vpn">  
 <img src="https://img.shields.io/badge/GET_Planet_VPN-darkgreen?style=for-the-badge&logo=apple" alt="GET Planet VPN">  
 </a>  
 </div>  
